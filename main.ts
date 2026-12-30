@@ -10,7 +10,7 @@ const outputName = inputName.slice(0, -3) + '.out';
 const outputPath = join(outputDir, outputName);
 
 if (input.length === 0) {
-  writeFileSync(outputPath, Buffer.alloc(0));
+  writeFileSync(outputPath, input);
 } else {
   const starts = [0];
   for (let i = 0; i < input.length; i++) {
